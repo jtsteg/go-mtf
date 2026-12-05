@@ -4,6 +4,7 @@ import (
 	"encoding/binary"
 	"errors"
 	"io"
+	"fmt"
 )
 
 // MTF software-compression and data-encryption frame support.
